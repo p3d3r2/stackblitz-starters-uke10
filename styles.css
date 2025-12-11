@@ -76,18 +76,54 @@ img {
 
 .buttonColor {
   background-color: plum;
+
+  /* Longhand */
+  transition-property: background-color;
+  transition-timing-function: ease-in-out;
+  transition-delay: 0;
+  transition-duration: 0.5s;
+
+  /* Shorthand */
+  transition: background-color ease-in-out 0.5s 1s;
 }
 
 .buttonColor:hover {
   background-color: aquamarine;
 }
 
+.buttonColor:active {
+  background-color: aqua;
+}
+
+.buttonColor:focus {
+  background-color: chocolate;
+}
+
 .buttonSize {
   width: inherit;
+
+  transition-property: scale;
+  transition-timing-function: ease-in;
+  transition-delay: 0.1s;
+  transition-duration: 0.5s;
+}
+
+.buttonSize:hover {
+  scale: 1.5;
+  margin: 0 15px;
 }
 
 .buttonOpacity {
   opacity: 0.5;
+
+  transition-property: opacity;
+  transition-timing-function: ease-out;
+  transition-delay: 0.2s;
+  transition-duration: 0.8s;
+}
+
+.buttonOpacity:hover {
+  opacity: 1;
 }
 
 /* ANIMASJONER */
@@ -100,14 +136,57 @@ img {
 
 .slideInLeftCard {
   background-color: beige;
+
+  /* Longhand */
+  animation-name: slideInLeft;
+  animation-duration: 3.33s;
+  animation-timing-function: ease-in-out;
+  animation-delay: 1s;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-1000px)
+    background-color: inherit;
+  }
+  to {
+    transform: translateX(0px);
+    background-color: aquamarine;
+  }
 }
 
 .slideInRightCard {
   background-color: beige;
+
+  /* Longhand */
+  animation-name: slideInRight;
+  animation-duration: 3.33s;
+  animation-timing-function: ease-in-out;
+  animation-delay: 1s;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+
 }
 
-.rotate {
+@keyframes slideInRight {
+  0% {
+    transform: translateX(1000px);
+  }
+  90% {
+    transform: translateX(-33px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.rotateCard {
   background-color: beige;
+
+  /* Longhand */
 }
 
 /* -- FOOTER -- */
